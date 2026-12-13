@@ -1,0 +1,49 @@
+{
+  "generate.predict": {
+    "traces": [],
+    "train": [],
+    "demos": [
+      {
+        "question": "What is DSPy?",
+        "answer": "DSPy is a framework for programming language models."
+      },
+      {
+        "question": "What is Vector DB?",
+        "answer": "Vector databases store embeddings for similarity search."
+      },
+      {
+        "question": "What is Vector DB?",
+        "answer": "Vector databases store embeddings for similarity search."
+      },
+      {
+        "question": "What is Prompt Engineering?",
+        "answer": "Prompt engineering is the art of writing effective prompts."
+      }
+    ],
+    "signature": {
+      "instructions": "Provide a structured response to the following question that includes the question itself, the reasoning behind the answer, and the answer in a clear and concise manner.",
+      "fields": [
+        {
+          "prefix": "Question:",
+          "description": "${question}"
+        },
+        {
+          "prefix": "Reasoning:",
+          "description": "${reasoning}"
+        },
+        {
+          "prefix": "Answer:",
+          "description": "${answer}"
+        }
+      ]
+    },
+    "lm": null
+  },
+  "metadata": {
+    "dependency_versions": {
+      "python": "3.12",
+      "dspy": "3.3.1",
+      "cloudpickle": "3.1"
+    }
+  }
+}
